@@ -336,5 +336,5 @@ _"Conhecimento é poder, e a verdadeira liberdade vem do domínio sobre a inform
 | ⭐ Stars | 0 |
 | 🍴 Forks | 0 |
 | 📌 Issues abertas | 0 |
-| 🕐 Último commit | 2026-11-14 |
+| 🕐 Último commit | 2026-12-01 |
 <!-- metrics:end -->
